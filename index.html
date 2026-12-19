@@ -12,7 +12,7 @@
 
   <meta
     name="description"
-    content="Meenakshi Traders offers cattle feed, punnakku, grains, millets and rice varieties. Contact us for product availability and wholesale or retail enquiries."
+    content="Meenakshi Traders supplies cattle feed, punnakku, grains, millets and rice. Contact us for wholesale and retail enquiries."
   />
 
   <meta
@@ -199,7 +199,12 @@
 
 <body class="bg-brand-cream/20 text-brand-dark font-sans antialiased selection:bg-brand-leaf selection:text-white">
 
-  <div id="root"></div>
+  <div id="root">
+    <!-- Static fallback heading for crawlers before the React app renders. React replaces this content on load. -->
+    <main>
+      <h1>Your Trusted Partner for Cattle Feed &amp; Agricultural Products</h1>
+    </main>
+  </div>
 
   <script type="module" src="/src/main.tsx"></script>
 
